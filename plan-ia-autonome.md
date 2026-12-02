@@ -1,6 +1,6 @@
 # Plan proposé : brancher PCX sur le Worker ia-autonome
 
-> **Statut : proposition, en attente de validation.** Le Worker n'est pas modifié tant que ce plan n'est pas validé, étape par étape. Aucune clé secrète n'est touchée, aucune dépense n'est faite sans accord (budget total : 30 €).
+> **Statut : étapes 0, 1 et 2 faites le 2 décembre 2026 ; étapes suivantes en attente de validation.** Le Worker n'est modifié qu'après validation de chaque étape. Aucune clé secrète n'est touchée, aucune dépense n'est faite sans accord (budget total : 30 €).
 
 ## Ce que fait le Worker aujourd'hui
 
@@ -8,17 +8,17 @@ Une tâche planifiée lit les produits et les ventes Chariow, demande à l'IA (L
 
 ## Les étapes, dans l'ordre
 
-| # | Étape | Outils PCX | Coût | Ce qu'il faudra faire de ton côté |
-|---|---|---|---|---|
-| 0 | **Sécuriser les adresses d'administration du Worker** (priorité, détails donnés en privé) | Hono | 0 € | Choisir une clé d'accès et la ranger toi-même dans les secrets Cloudflare |
-| 1 | Mettre le code du Worker dans un dépôt GitHub (privé conseillé), avec tests et mise en ligne automatique | Wrangler | 0 € | Créer le dépôt ou valider sa création |
-| 2 | Robot Telegram avec vraies commandes (/rapport, /produit, /image, /script, /ventes) et boutons « Valider » / « Refaire » | grammY | 0 € | Rien (le branchement Telegram actuel est gardé) |
-| 3 | Couvertures prêtes à publier : titre, prix et « Commande ici 👉 » écrits automatiquement sur l'image | Satori + resvg-wasm | 0 € | Choisir les couleurs et la police |
-| 4 | Fiches produits fiables : réponses structurées et vérifiées au lieu de chercher « TITRE » dans le texte | AI SDK + workers-ai-provider | 0 € | Rien |
-| 5 | Une équipe d'agents qui garde sa mémoire : Directeur, Adjoint, Marketing, Création, Service client ; journal des ventes complet en base | Cloudflare Agents SDK, Drizzle + D1 | 0 € (offre gratuite) | Valider le rôle de chaque agent |
-| 6 | *(optionnel)* Vidéos TikTok fabriquées à partir du script | MoneyPrinterTurbo sur ton ordinateur, ou Remotion | 0 € sur ton PC | Installer l'outil sur ton PC (accompagné pas à pas) |
-| 7 | *(optionnel)* Publications programmées sur TikTok et les autres réseaux | Postiz | ~5 €/mois de serveur | Créer les applications développeur TikTok/Meta et attendre leur validation |
-| 8 | *(optionnel)* Service client sur WhatsApp, par l'API officielle | WhatsApp Business Cloud API | Selon les messages envoyés | Compte WhatsApp Business vérifié chez Meta |
+| # | Statut | Étape | Outils PCX | Coût | Ce qu'il faudra faire de ton côté |
+|---|---|---|---|---|---|
+| 0 | ✅ Fait | **Sécuriser les adresses d'administration du Worker** (détails donnés en privé) | — | 0 € | Rien : les actions d'administration passent par les commandes Telegram |
+| 1 | ✅ Fait | Code du Worker dans un dépôt GitHub privé, avec tests et mise en ligne automatique sûre (les secrets sont vérifiés avant chaque mise en ligne) | Wrangler | 0 € | Fait : dépôt créé, clé Cloudflare rangée dans GitHub |
+| 2 | ✅ Fait | Robot Telegram avec vraies commandes (/aide, /rapport, /lancer, /produit, /image, /script, /ventes, /pulse) et boutons « Valider » / « Refaire » / « Nouvelle image » ; longs travaux d'IA dans une file d'attente Cloudflare (jusqu'à 15 min) | grammY, Cloudflare Queues | 0 € (offre gratuite) | Rien |
+| 3 | À valider | Couvertures prêtes à publier : titre, prix et « Commande ici 👉 » écrits automatiquement sur l'image | Satori + resvg-wasm | 0 € | Choisir les couleurs et la police |
+| 4 | À valider | Fiches produits fiables : réponses structurées et vérifiées au lieu de chercher « TITRE » dans le texte | AI SDK + workers-ai-provider | 0 € | Rien |
+| 5 | À valider | Une équipe d'agents qui garde sa mémoire : Directeur, Adjoint, Marketing, Création, Service client ; journal des ventes complet en base | Cloudflare Agents SDK, Drizzle + D1 | 0 € (offre gratuite) | Valider le rôle de chaque agent |
+| 6 | À valider | *(optionnel)* Vidéos TikTok fabriquées à partir du script | MoneyPrinterTurbo sur ton ordinateur, ou Remotion | 0 € sur ton PC | Installer l'outil sur ton PC (accompagné pas à pas) |
+| 7 | À valider | *(optionnel)* Publications programmées sur TikTok et les autres réseaux | Postiz | ~5 €/mois de serveur | Créer les applications développeur TikTok/Meta et attendre leur validation |
+| 8 | À valider | *(optionnel)* Service client sur WhatsApp, par l'API officielle | WhatsApp Business Cloud API | Selon les messages envoyés | Compte WhatsApp Business vérifié chez Meta |
 
 ## Garde-fous gardés à chaque étape
 
