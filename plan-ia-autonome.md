@@ -1,6 +1,6 @@
 # Plan proposé : brancher PCX sur le Worker ia-autonome
 
-> **Statut : étapes 0, 1 et 2 faites le 2 décembre 2026 ; étape 3 en ligne le 2 décembre 2026, à essayer sur Telegram ; étapes suivantes en attente de validation.** Le Worker n'est modifié qu'après validation de chaque étape. Aucune clé secrète n'est touchée, aucune dépense n'est faite sans accord (budget total : 30 €).
+> **Statut : étapes 0, 1 et 2 faites le 2 décembre 2026 ; étape 3 faite et validée sur Telegram le 2 décembre 2026 ; étapes suivantes en attente de validation.** Le Worker n'est modifié qu'après validation de chaque étape. Aucune clé secrète n'est touchée, aucune dépense n'est faite sans accord (budget total : 30 €).
 
 ## Ce que fait le Worker aujourd'hui
 
@@ -13,7 +13,7 @@ Une tâche planifiée lit les produits et les ventes Chariow, demande à l'IA (L
 | 0 | ✅ Fait | **Sécuriser les adresses d'administration du Worker** (détails donnés en privé) | — | 0 € | Rien : les actions d'administration passent par les commandes Telegram |
 | 1 | ✅ Fait | Code du Worker dans un dépôt GitHub privé, avec tests et mise en ligne automatique sûre (les secrets sont vérifiés avant chaque mise en ligne) | Wrangler | 0 € | Fait : dépôt créé, clé Cloudflare rangée dans GitHub |
 | 2 | ✅ Fait | Robot Telegram avec vraies commandes (/aide, /rapport, /lancer, /produit, /image, /script, /ventes, /pulse) et boutons « Valider » / « Refaire » / « Nouvelle image » ; longs travaux d'IA dans une file d'attente Cloudflare (jusqu'à 15 min) | grammY, Cloudflare Queues | 0 € (offre gratuite) | Rien |
-| 3 | 🧪 En ligne, à essayer | Couvertures prêtes à publier : titre, prix et « Commande ici 👉 » écrits automatiquement sur l'image | Cloudflare Images (au lieu de Satori + resvg-wasm : ~900 ms de calcul par couverture, impossible avec les 10 ms du plan gratuit) | 0 € (5 000/mois gratuits, refus sans frais au-delà) | Dire si les couleurs et la police conviennent (par défaut : titre blanc, prix jaune, police Poppins) |
+| 3 | ✅ Fait | Couvertures prêtes à publier : titre, prix et « Commande ici 👉 » écrits automatiquement sur l'image | Cloudflare Images (au lieu de Satori + resvg-wasm : ~900 ms de calcul par couverture, impossible avec les 10 ms du plan gratuit) | 0 € (5 000/mois gratuits, refus sans frais au-delà) | Fait : couverture essayée sur Telegram et validée (titre blanc, prix jaune, police Poppins) |
 | 4 | À valider | Fiches produits fiables : réponses structurées et vérifiées au lieu de chercher « TITRE » dans le texte | AI SDK + workers-ai-provider | 0 € | Rien |
 | 5 | À valider | Une équipe d'agents qui garde sa mémoire : Directeur, Adjoint, Marketing, Création, Service client ; journal des ventes complet en base | Cloudflare Agents SDK, Drizzle + D1 | 0 € (offre gratuite) | Valider le rôle de chaque agent |
 | 6 | À valider | *(optionnel)* Vidéos TikTok fabriquées à partir du script | MoneyPrinterTurbo sur ton ordinateur, ou Remotion | 0 € sur ton PC | Installer l'outil sur ton PC (accompagné pas à pas) |
