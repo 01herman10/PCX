@@ -26,3 +26,7 @@ Une tâche planifiée lit les produits et les ventes Chariow, demande à l'IA (L
 - Toute action qui coûte de l'argent ou publie au nom de la boutique passe d'abord par une validation sur Telegram.
 - Chaque outil est relu (code de la version installée, empreinte, scripts d'installation) au moment de l'installer, selon [securite.md](securite.md).
 - Les clés (Chariow, Telegram, WhatsApp…) restent dans les secrets Cloudflare, jamais dans le code ni dans ce dépôt.
+
+## Étape suivante demandée : MAYSON
+
+Cerveau, site privé, tâches complexes, recherche des vrais besoins, nom et voix : liste des dépôts vérifiés et plan d’assemblage dans [mayson-depots.md](mayson-depots.md). **En attente de validation avant tout code.**
