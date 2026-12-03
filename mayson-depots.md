@@ -1,7 +1,31 @@
 # MAYSON — dépôts GitHub retenus et plan d'assemblage
 
 > Étape 1 de la demande MAYSON (cerveau, site privé, tâches complexes, recherche des vrais besoins, voix).
-> Vérifié le 3 décembre 2026. **Rien n'est encore codé : en attente de validation.**
+> Vérifié le 3 décembre 2026. **Étape A faite et en ligne** (voir plus bas) ; étapes B à E en attente de validation.
+
+## Mise à jour du 3 décembre : nouvelle règle du patron
+
+« Ne dépends pas des dépôts : copie le code utile directement dans MAYSON, analyse-le, adapte-le et améliore-le.
+Seulement des dépôts sous licence MIT ou Apache 2.0, avec les mentions des auteurs dans CREDITS.md. »
+
+Conséquences sur la liste ci-dessous :
+
+| Avant | Maintenant |
+|---|---|
+| Paquets `agents`, `ai`, `workers-ai-provider` installés | **Code utile copié et adapté** dans `src/mayson/` du dépôt IA-autonome (réparation du JSON coupé, lecture des réponses de Workers AI, états d'accord) ; aucun nouveau paquet installé. Crédits : `CREDITS.md` et `LICENSES/`. |
+| Satori + resvg-wasm (MPL-2.0) pour les affiches | **Écartés** (licence MPL). Étape C : dessin directement avec le Canvas du navigateur (aucune bibliothèque) ; dans le Worker, Cloudflare Images. |
+| mediabunny (MPL-2.0) pour les vidéos | **Écarté** (licence MPL). Étape D : WebCodecs du navigateur + code d'assemblage MP4 à reprendre d'un dépôt MIT (à vérifier à l'étape D, par exemple Vanilagy/mp4-muxer). |
+| ffmpeg.wasm (moteur GPL) pour le montage | **Écarté** (GPL). Montage simple fait avec WebCodecs (couper, coller, texte, musique). |
+| sherpa-onnx (Apache 2.0) pour la voix | **Gardé** (Apache 2.0). Les voix Piper ne sont pas des dépôts de code : `fr_FR-gilles-low` (CC0, domaine public) ou `fr_FR-mls-medium` (CC-BY 4.0) — à choisir à l'étape E. |
+| agents-starter (React) pour le site | Remplacé par un **site écrit pour MAYSON** (une page, sans bibliothèque), servi par le Worker à l'adresse `/mayson`. |
+| Nouveau Worker « mayson » séparé | **Dans le Worker ia-autonome**, comme demandé : la mémoire est une base D1 (`mayson-memoire`) plutôt qu'un Durable Object, ce qui évite « wrangler deploy ». |
+
+## Étape A — faite le 3 décembre 2026
+
+Cerveau (comprendre, découper, chercher, faire, vérifier, expliquer), mémoire D1 et carnet de leçons, accord avant toute
+action qui ne s'annule pas (boutons Telegram et site), site privé `/mayson` fermé par la clé `MAYSON_CLE`, messages libres
+Telegram envoyés à MAYSON. Vérifié chez Cloudflare avec le vrai modèle (lecture des ventes ; parcours d'accord complet).
+Il reste au patron à régler sa clé `MAYSON_CLE` (guide donné sur Telegram/conversation).
 
 ## Comment les dépôts ont été vérifiés
 
@@ -114,7 +138,7 @@ ses boutons, ses images et son script TikTok sans changement) :
 
 | # | Étape | Ce que tu auras | Ce qu'il faudra faire de ton côté |
 |---|---|---|---|
-| A | Cerveau + site privé (texte) + mémoire + accord avant action ; Telegram relié | Parler à MAYSON par écrit, sur le site et sur Telegram | Choisir ta clé `MAYSON_CLE` et la taper toi-même (guidé) |
+| A ✅ | Cerveau + site privé (texte) + mémoire + accord avant action ; Telegram relié | Parler à MAYSON par écrit, sur le site et sur Telegram | Choisir ta clé `MAYSON_CLE` et la taper toi-même (guidé) |
 | B | Recherche des vrais besoins + nouvelle fiche produit vérifiée, dans le rapport du matin | Un besoin réel et sa source avant chaque fiche | Créer une clé YouTube gratuite (guidé pas à pas) |
 | C | Images aux dimensions exactes, affiches, texte sur image | Images prêtes pour chaque réseau et pour l'impression | Rien |
 | D | Vidéos dans le navigateur (création, puis montage) | Vidéos TikTok verticales | Rien |
