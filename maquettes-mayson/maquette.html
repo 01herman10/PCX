@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MAYSON — proposition de style</title>
+<style>
+/* Trois propositions de style pour MAYSON : #a Nébuleuse, #b Aurore, #c Saphir. Polices du système (aucune licence à gérer). */
+:root{--f1:#0b1026;--f2:#121a3a;--panneau:rgba(255,255,255,.04);--bord:rgba(160,180,255,.14);--texte:#e9ecff;--doux:#9aa3c7;
+  --a1:#7c5cff;--a2:#4fd1ff;--lueur:#4fd1ff;--moi:linear-gradient(135deg,#3b2f8f,#2a3d8f);--nom:"Nébuleuse"}
+body.b{--f1:#0e0b1f;--f2:#1b1035;--bord:rgba(236,160,255,.16);--texte:#f6eefe;--doux:#b7a6cf;--a1:#a855f7;--a2:#ec4899;--lueur:#fbbf77;
+  --moi:linear-gradient(135deg,#6d28d9,#be185d)}
+body.c{--f1:#050d1f;--f2:#0b1a36;--bord:rgba(120,170,255,.16);--texte:#eaf2ff;--doux:#8fa3c4;--a1:#3b82f6;--a2:#60a5fa;--lueur:#f5c26b;
+  --moi:linear-gradient(135deg,#1d4ed8,#1e3a8a)}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;color:var(--texte);font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  background:radial-gradient(1200px 700px at 75% -10%,color-mix(in srgb,var(--a1) 28%,transparent),transparent 60%),
+             radial-gradient(900px 600px at -10% 110%,color-mix(in srgb,var(--a2) 18%,transparent),transparent 60%),
+             linear-gradient(180deg,var(--f1),var(--f2));overflow:hidden}
+.appli{display:grid;grid-template-columns:280px 1fr;height:100vh}
+aside{border-right:1px solid var(--bord);background:rgba(0,0,0,.18);backdrop-filter:blur(12px);padding:18px 14px;display:flex;flex-direction:column;gap:14px}
+.marque{display:flex;align-items:center;gap:10px;padding:4px 6px}
+.marque .logo{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 8%,var(--a2) 30%,var(--a1) 70%,transparent 72%);
+  box-shadow:0 0 18px color-mix(in srgb,var(--a2) 60%,transparent)}
+.marque b{letter-spacing:.32em;font-size:15px}
+.marque small{display:block;color:var(--doux);font-size:11px;letter-spacing:.08em}
+.nouvelle{border:1px solid var(--bord);background:var(--panneau);color:var(--texte);border-radius:12px;padding:10px 12px;font:600 14px system-ui;text-align:left}
+.nouvelle span{color:var(--lueur)}
+.titre-liste{color:var(--doux);font-size:11px;text-transform:uppercase;letter-spacing:.14em;margin:6px 6px 0}
+.conv{padding:10px 12px;border-radius:12px;color:var(--doux);font-size:14px;border:1px solid transparent}
+.conv strong{display:block;color:var(--texte);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.conv.active{background:linear-gradient(90deg,color-mix(in srgb,var(--a1) 22%,transparent),transparent);border-color:var(--bord)}
+main{display:flex;flex-direction:column;height:100vh;min-width:0}
+header{display:flex;align-items:center;gap:12px;padding:16px 28px;border-bottom:1px solid var(--bord)}
+header h1{margin:0;font-size:17px;font-weight:600}
+.pastille{margin-left:auto;display:flex;align-items:center;gap:8px;color:var(--doux);font-size:13px}
+.pastille i{width:8px;height:8px;border-radius:50%;background:var(--lueur);box-shadow:0 0 10px var(--lueur)}
+.fil{flex:1;overflow:auto;padding:26px 28px 10px;display:flex;flex-direction:column;gap:16px;max-width:900px;width:100%;margin:0 auto}
+.bulle{max-width:82%;padding:14px 16px;border-radius:18px}
+.bulle.moi{align-self:flex-end;background:var(--moi);border-bottom-right-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.bulle.ia{align-self:flex-start;background:var(--panneau);border:1px solid var(--bord);border-bottom-left-radius:6px;backdrop-filter:blur(8px)}
+.bulle.ia .qui{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--doux);margin-bottom:6px}
+.bulle.ia .qui::before{content:"";width:14px;height:14px;border-radius:50%;background:radial-gradient(circle,var(--a2),var(--a1))}
+.equipe{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 2px}
+.agent{font-size:12px;padding:5px 10px;border-radius:999px;border:1px solid var(--bord);background:rgba(255,255,255,.03);color:var(--doux)}
+.agent.fait{color:var(--texte);border-color:color-mix(in srgb,var(--a2) 50%,transparent)}
+.agent.encours{color:var(--texte);border-color:var(--lueur);animation:pulse 1.6s ease-in-out infinite}
+.bulle h3{margin:6px 0 4px;font-size:14px}
+.bulle ul{margin:4px 0 0;padding-left:18px}
+.bas{padding:8px 28px 34px;max-width:900px;width:100%;margin:0 auto;display:flex;align-items:center;gap:16px}
+.saisie{flex:1;display:flex;align-items:center;gap:10px;border:1px solid var(--bord);background:rgba(255,255,255,.05);border-radius:18px;padding:10px 12px 10px 16px;backdrop-filter:blur(10px)}
+.saisie span{flex:1;color:var(--doux)}
+.envoyer{width:38px;height:38px;border-radius:12px;border:0;background:linear-gradient(135deg,var(--a1),var(--a2));color:#fff;font-size:18px}
+/* Le gros bouton rond « comme Jarvis » */
+.orbe{position:relative;width:86px;height:86px;flex:none;border-radius:50%;border:0;cursor:pointer;
+  background:radial-gradient(circle at 35% 30%,#fff 0 6%,var(--a2) 26%,var(--a1) 62%,color-mix(in srgb,var(--a1) 40%,#000) 100%);
+  box-shadow:0 0 30px color-mix(in srgb,var(--a2) 55%,transparent),0 0 80px color-mix(in srgb,var(--a1) 40%,transparent),inset 0 -8px 20px rgba(0,0,0,.35);
+  animation:respire 3.2s ease-in-out infinite}
+.orbe::before,.orbe::after{content:"";position:absolute;inset:-10px;border-radius:50%;border:2px solid color-mix(in srgb,var(--lueur) 70%,transparent);opacity:.0;animation:onde 2.4s ease-out infinite}
+.orbe::after{animation-delay:1.2s}
+.orbe svg{position:absolute;inset:0;margin:auto;width:30px;height:30px;fill:#fff;filter:drop-shadow(0 0 6px rgba(255,255,255,.6))}
+.etat{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:6px;white-space:nowrap;font-size:11px;color:var(--lueur);letter-spacing:.06em}
+.etiquette{position:fixed;bottom:14px;left:18px;z-index:5;padding:6px 12px;border-radius:999px;background:rgba(0,0,0,.45);border:1px solid var(--bord);font:600 12px system-ui;letter-spacing:.08em}
+@keyframes respire{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+@keyframes onde{0%{transform:scale(.9);opacity:.7}100%{transform:scale(1.6);opacity:0}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--lueur) 40%,transparent)}50%{box-shadow:0 0 0 6px transparent}}
+@keyframes entree{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (max-width:760px){
+  .appli{grid-template-columns:1fr} aside{display:none}
+  header{padding:12px 16px} .fil{padding:16px} .bas{padding:6px 12px 16px;flex-direction:column-reverse}
+  .bulle{max-width:92%} .orbe{width:96px;height:96px;margin-bottom:22px}
+  .menu{display:inline-block!important}
+}
+.menu{display:none;font-size:22px;color:var(--doux)}
+</style>
+</head>
+<body>
+<div class="etiquette" id="etiquette"></div>
+<div class="appli">
+  <aside>
+    <div class="marque"><div class="logo"></div><div><b>MAYSON</b><small>ton assistant</small></div></div>
+    <button class="nouvelle"><span>＋</span> Nouvelle conversation</button>
+    <div class="titre-liste">Aujourd'hui</div>
+    <div class="conv active"><strong>Affiche TikTok pour le guide des prix</strong>il y a 5 min</div>
+    <div class="conv"><strong>Combien de ventes cette semaine ?</strong>10:42</div>
+    <div class="titre-liste">Ce mois-ci</div>
+    <div class="conv"><strong>Idées de produits pour les commerçants</strong>28 nov.</div>
+    <div class="conv"><strong>Vidéo avec mes 4 photos</strong>21 nov.</div>
+    <div class="titre-liste">Plus ancien</div>
+    <div class="conv"><strong>Script TikTok « vendre sur WhatsApp »</strong>3 oct.</div>
+  </aside>
+  <main>
+    <header><span class="menu">☰</span><h1>Affiche TikTok pour le guide des prix</h1><div class="pastille"><i></i>MAYSON est prête</div></header>
+    <div class="fil">
+      <div class="bulle moi">Fais-moi une affiche TikTok pour le guide des prix, avec un texte de publication.</div>
+      <div class="bulle ia"><div class="qui">MAYSON · plan de l'équipe</div>
+        J'ai découpé ta demande en trois tâches qui avancent en même temps :
+        <div class="equipe"><span class="agent fait">✓ Chef : plan</span><span class="agent fait">✓ Ventes : ton meilleur prix</span><span class="agent encours">◌ Images : affiche 1080 × 1920</span><span class="agent encours">◌ Rédaction : 3 textes, je garde le meilleur</span></div>
+      </div>
+      <div class="bulle ia"><div class="qui">MAYSON</div>
+        <h3>Ce que j'ai fait</h3>J'ai comparé trois accroches et gardé celle qui parle le plus aux vendeurs WhatsApp.
+        <h3>Pourquoi</h3><ul><li>Ton guide se vend 3 500 FCFA : prix écrit tel quel.</li><li>Format vertical 1080 × 1920, texte lisible sur téléphone.</li></ul>
+      </div>
+    </div>
+    <div class="bas">
+      <div class="saisie"><span>Écris ou dis « Hey Mayson »…</span><button class="envoyer">➤</button></div>
+      <button class="orbe" aria-label="Parler à MAYSON"><svg viewBox="0 0 24 24"><path d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-2.08A7 7 0 0 0 19 12h-2z"/></svg><span class="etat">J'écoute…</span></button>
+    </div>
+  </main>
+</div>
+<script>
+const styles = { a: "A · Nébuleuse", b: "B · Aurore", c: "C · Saphir" };
+const s = (location.hash || "#a").slice(1);
+document.body.className = s;
+document.getElementById("etiquette").textContent = styles[s] || styles.a;
+</script>
+</body>
+</html>
