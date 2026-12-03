@@ -1,7 +1,7 @@
 # Refonte de MAYSON — dépôts vérifiés et plan
 
 > 3 décembre 2026, mis à jour le soir. Styles choisis : **A · Maison** (sombre, logo or) et **B · Atelier** (clair).
-> **Étape 1 en ligne (IA-autonome f4b5a6d), à valider par le patron** ; les étapes suivantes attendent cette validation.
+> **Étape 1 validée** (IA-autonome f4b5a6d). **Étape 2 en ligne (fb4adc5), à valider par le patron** ; les étapes suivantes attendent cette validation.
 > Règle : seulement MIT ou Apache 2.0 ; le code utile est **copié dans MAYSON**, adapté et amélioré, avec les
 > auteurs cités dans `CREDITS.md` du dépôt IA-autonome.
 
@@ -138,8 +138,8 @@ son **ton** (tutoiement, vouvoiement, plus familier) et le **niveau d'explicatio
 
 | # | Étape | Contenu |
 |---|---|---|
-| 1 | Design, comptes, conversations — **🧪 en ligne, à valider** | Styles Maison / Atelier, jour-nuit, logo partout et icône d'onglet ; comptes propriétaire et Pro (créés par le propriétaire, clé montrée une fois) ; préférences ; conversations (liste à gauche, reprise, mémoire et résumé des longues conversations) ; données de chacun séparées ; résumé d'activité pour le propriétaire. |
-| 2 | Cerveau en équipe | Chef et agents spécialisés, tâches en parallèle, plusieurs pistes, relecture, « que sais-tu faire ? ». |
+| 1 | Design, comptes, conversations — **✅ validée** | Styles Maison / Atelier, jour-nuit, logo partout et icône d'onglet ; comptes propriétaire et Pro (créés par le propriétaire, clé montrée une fois) ; préférences ; conversations (liste à gauche, reprise, mémoire et résumé des longues conversations) ; données de chacun séparées ; résumé d'activité pour le propriétaire. |
+| 2 | Cerveau en équipe — **🧪 en ligne, à valider** | Chef et agents spécialisés, tâches en parallèle, plusieurs pistes, relecture, « que sais-tu faire ? ». |
 | 3 | Voix | « Hey Mayson », bouton-fleur animé, voix d'homme. |
 | 4 | Vidéos à partir de photos | Dans le navigateur, 1080 × 1920. |
 | 5 | Inscriptions et abonnements | Inscription par e-mail (Brevo), formule gratuite limitée, Pro vendu sur Chariow, clé par e-mail, limites par formule. |
