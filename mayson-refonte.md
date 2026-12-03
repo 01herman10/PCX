@@ -1,6 +1,6 @@
 # Refonte de MAYSON — dépôts vérifiés et plan
 
-> 3 décembre 2026. **Rien n'est encore codé : en attente de validation**, puis travail étape par étape.
+> 3 décembre 2026, mis à jour le soir. **Rien n'est encore codé : en attente du choix de style et de la validation**, puis travail étape par étape.
 > Règle : seulement MIT ou Apache 2.0 ; le code utile est **copié dans MAYSON**, adapté et amélioré, avec les
 > auteurs cités dans `CREDITS.md` du dépôt IA-autonome.
 
@@ -79,3 +79,39 @@ pastilles de l'équipe (« Chef : plan », « Images : affiche »…) qui s'allu
 - **Voix** : MAYSON n'entend « Hey Mayson » que quand le site est ouvert ; sur téléphone, l'écran doit rester allumé.
 - **Vidéos** : fabriquées dans le navigateur. Rapide sur ordinateur et sur un téléphone Android récent avec Chrome ;
   sur iPhone, la voix off peut manquer selon la version de Safari.
+
+## Mise à jour du 3 décembre (soir)
+
+### Dépôts ajoutés (mêmes règles, vérifiés)
+
+| Point | Dépôt | Licence | ★ | Ce qu'on reprend |
+|---|---|---|---|---|
+| Équipe d'agents, mémoire, relecture | [anthropics/claude-cookbooks](https://github.com/anthropics/claude-cookbooks) — `patterns/agents` (chef et ouvriers, « évaluer puis améliorer », orchestration en parallèle, chef de recherche et sous-agents), `misc/session_memory_compaction` (résumé des longues conversations), `managed_agents/memory_distill` (leçons tirées des échanges), `claude_agent_sdk/chief_of_staff_agent` (« chef de cabinet » et ses agents) | MIT (© 2023 Anthropic) | 55 617 | **Méthodes et consignes seulement**, réécrites pour les modèles gratuits de Cloudflare : aucun service payant. |
+| Capacités et style | [anthropics/skills](https://github.com/anthropics/skills) — format des compétences (nom + description courte, détails chargés au besoin), `frontend-design`, `brand-guidelines` | Apache 2.0 (chaque dossier a sa licence) | 203 944 | Liste complète de « ce que MAYSON sait faire » ; règles d'application d'une identité de marque. |
+| Organisation des agents | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | MIT | 61 462 | Chaque agent : rôle, objectif, consignes ; chaque tâche : résultat attendu. |
+| Affichage des réponses | [markdown-it/markdown-it](https://github.com/markdown-it/markdown-it) 14.3.3 | MIT | 22 079 | Remplace snarkdown (plus mis à jour depuis 2020). Code vérifié : aucun envoi de données, aucun script d'installation. |
+| Icônes | [tabler/tabler-icons](https://github.com/tabler/tabler-icons) 3.52.0 | MIT | 22 926 | Icônes fines et sobres (aucun émoji dans l'interface). Code vérifié. |
+
+Écartés : microsoft/autogen (archivé, licence CC-BY), pipecat (licence BSD), ricky0123/vad (licence non reconnue),
+LlamaIndexTS (archivé).
+
+### Logo officiel : DJESUSMAYSON PCX
+
+Logo fourni par le patron (fleur brun foncé sur or brossé). Versions préparées **sans toucher au dessin** :
+fond transparent en brun (fonds clairs), en blanc cassé et en or (fonds sombres), agrandies ×2 avec des bords nets ;
+logo carré 826 / 512 / 180 px ; icônes d'onglet 64 et 32 px. Les fichiers restent **hors de ce dépôt public** et iront dans
+le dépôt privé IA-autonome. Photo du robot Telegram : à poser par le patron avec BotFather (`/setuserpic`), Telegram ne
+permet pas à un robot de changer sa propre photo.
+
+### Nouvelles propositions de style (avec le logo)
+
+Les trois premières propositions (colorées) et la deuxième série (Onyx, Ivoire, Graphite) sont remplacées par trois styles
+fondés sur les couleurs du logo — or brossé, brun presque noir, blanc cassé —, sérieux et sobres :
+
+- **A · Maison** : tout en brun presque noir, or brossé discret, texte blanc cassé.
+- **B · Atelier** : clair, blanc cassé, brun pour le texte, or pour les détails.
+- **C · Signature** : colonne de gauche brun presque noir avec le logo or, zone de travail blanc cassé.
+
+Communs : polices du système (titres à empattements), icônes fines, une seule couleur d'accent (l'or), animations rares
+et lentes ; bouton rond = la fleur du logo dans un cercle sombre, fine bague dorée et lueur dorée discrète ; page de
+connexion avec le logo carré.
