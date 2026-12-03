@@ -115,3 +115,36 @@ fondés sur les couleurs du logo — or brossé, brun presque noir, blanc cassé
 Communs : polices du système (titres à empattements), icônes fines, une seule couleur d'accent (l'or), animations rares
 et lentes ; bouton rond = la fleur du logo dans un cercle sombre, fine bague dorée et lueur dorée discrète ; page de
 connexion avec le logo carré.
+
+## Décisions du patron (3 décembre, nuit) et plan complet
+
+**Style** : A · Maison (sombre, logo or) et B · Atelier (clair, logo brun). À la première connexion, chaque personne choisit :
+apparence **automatique** (claire de 6 h à 18 h à l'heure de l'appareil, sombre la nuit), toujours claire ou toujours sombre ;
+son **ton** (tutoiement, vouvoiement, plus familier) et le **niveau d'explication**. Elle peut le changer en parlant à MAYSON.
+
+**Plusieurs personnes** :
+- le **propriétaire** a tous les accès, sans limite ; il peut voir un **résumé de l'activité** des autres s'il le décide ;
+- les autres ont **leur propre espace MAYSON** (conversations, mémoire, fichiers, limites) et ne voient rien de ce que fait le
+  propriétaire (ni ventes, ni fiches, ni leçons de la boutique) ; chacun valide lui-même ses propres actions ;
+- formules : **gratuite** (inscription par e-mail, quelques créations gratuites renouvelées, différence nette avec le payant),
+  puis **Pro** (on commence par celle-ci), plus tard Master et Premium ;
+- **Pro vendu sur Chariow** (MoMo déjà encaissé) : à chaque vente, le Pulse ouvre l'accès pour un mois et la clé part par e-mail ;
+- **e-mails** : Brevo gratuit d'abord, puis un nom de domaine à toi (environ 10 € par an, avec ton accord) ;
+- **coût de l'IA** : gratuit pendant la construction, plan Cloudflare à 5 $ par mois dès les premiers clients (avec ton accord) ;
+- chaque personne pourra aussi relier **Telegram** à son compte.
+
+**Ton PC** : diagnostic en lecture seule (disques, SSD branchés ou non…), puis installation de MAYSON comme application.
+
+| # | Étape | Contenu |
+|---|---|---|
+| 1 | Design, comptes, conversations | Styles Maison / Atelier, jour-nuit, logo partout et icône d'onglet ; comptes propriétaire et Pro (créés par le propriétaire, clé montrée une fois) ; préférences ; conversations (liste à gauche, reprise, mémoire et résumé des longues conversations) ; données de chacun séparées ; résumé d'activité pour le propriétaire. |
+| 2 | Cerveau en équipe | Chef et agents spécialisés, tâches en parallèle, plusieurs pistes, relecture, « que sais-tu faire ? ». |
+| 3 | Voix | « Hey Mayson », bouton-fleur animé, voix d'homme. |
+| 4 | Vidéos à partir de photos | Dans le navigateur, 1080 × 1920. |
+| 5 | Inscriptions et abonnements | Inscription par e-mail (Brevo), formule gratuite limitée, Pro vendu sur Chariow, clé par e-mail, limites par formule. |
+| 6 | Telegram pour chacun | Lier son compte à Telegram. |
+| 7 | Ton PC | Diagnostic puis installation de MAYSON comme application. |
+| 8 | Ouverture au public | Conditions d'utilisation et confidentialité, nom de domaine, plan Cloudflare payant (avec ton accord). |
+
+Note : **markdown-it écarté** — il embarque `entities` (BSD-2-Clause) et `argparse` (PSF), pas MIT / Apache 2.0.
+Les réponses seront mises en forme par un petit afficheur écrit pour MAYSON, qui ne peut rien exécuter.
