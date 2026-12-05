@@ -1,7 +1,7 @@
 # Refonte de MAYSON — dépôts vérifiés et plan
 
-> 3 décembre 2026, mis à jour le soir. Styles choisis : **A · Maison** (sombre, logo or) et **B · Atelier** (clair).
-> **Étape 1 validée** (IA-autonome f4b5a6d). **Étape 2 en ligne (fb4adc5), à valider par le patron** ; les étapes suivantes attendent cette validation.
+> 3 décembre 2026, mis à jour le 5 décembre. Styles choisis : **A · Maison** (sombre, logo or) et **B · Atelier** (clair).
+> **Étape 1 validée** (IA-autonome f4b5a6d). **Étapes 2, 2 bis, 3 et 4 en ligne** (fb4adc5, 560619f), puis **les idées de LibreChat** (38eb740) : à valider par le patron.
 > Règle : seulement MIT ou Apache 2.0 ; le code utile est **copié dans MAYSON**, adapté et amélioré, avec les
 > auteurs cités dans `CREDITS.md` du dépôt IA-autonome.
 
@@ -140,8 +140,10 @@ son **ton** (tutoiement, vouvoiement, plus familier) et le **niveau d'explicatio
 |---|---|---|
 | 1 | Design, comptes, conversations — **✅ validée** | Styles Maison / Atelier, jour-nuit, logo partout et icône d'onglet ; comptes propriétaire et Pro (créés par le propriétaire, clé montrée une fois) ; préférences ; conversations (liste à gauche, reprise, mémoire et résumé des longues conversations) ; données de chacun séparées ; résumé d'activité pour le propriétaire. |
 | 2 | Cerveau en équipe — **🧪 en ligne, à valider** | Chef et agents spécialisés, tâches en parallèle, plusieurs pistes, relecture, « que sais-tu faire ? ». |
-| 3 | Voix | « Hey Mayson », bouton-fleur animé, voix d'homme. |
-| 4 | Vidéos à partir de photos | Dans le navigateur, 1080 × 1920. |
+| 2 bis | Paramètres et comptes — **🧪 en ligne, à valider** | Page Paramètres, compétences, comptes connectés (coffre chiffré, MAYSON demande le niveau de gestion), sessions, arrêter / réessayer, avis 👍 👎, pièces jointes, recherche, jauge de la part gratuite. |
+| 3 | Voix — **🧪 en ligne, à valider** | « Hey Mayson » appris sur l'appareil, bouton-fleur animé, voix d'homme de l'appareil, Whisper pour comprendre. |
+| 4 | Vidéos à partir de photos — **🧪 en ligne, à valider** | Dans le navigateur, MP4 1080 × 1920, texte, logo et voix off. |
+| + | Idées de LibreChat — **🧪 en ligne, à valider** | Projets, modèles de demandes, modifier et renvoyer, export (.md / PDF), notifications, tâches programmées, entrer avec l'empreinte. |
 | 5 | Inscriptions et abonnements | Inscription par e-mail (Brevo), formule gratuite limitée, Pro vendu sur Chariow, clé par e-mail, limites par formule. |
 | 6 | Telegram pour chacun | Lier son compte à Telegram. |
 | 7 | Ton PC | Diagnostic puis installation de MAYSON comme application. |
@@ -149,3 +151,20 @@ son **ton** (tutoiement, vouvoiement, plus familier) et le **niveau d'explicatio
 
 Note : **markdown-it écarté** — il embarque `entities` (BSD-2-Clause) et `argparse` (PSF), pas MIT / Apache 2.0.
 Les réponses seront mises en forme par un petit afficheur écrit pour MAYSON, qui ne peut rien exécuter.
+
+## Mise à jour du 5 décembre : idées de LibreChat, en ligne (38eb740)
+
+Repérées chez [LibreChat](https://github.com/danny-avila/LibreChat) (MIT, 47 785 ★), **réécrites pour MAYSON sans code copié** :
+
+| Idée | Ce que tu as |
+|---|---|
+| Projets | Des conversations rangées ensemble (« Boutique wax »…), avec des consignes que MAYSON suit dans chacune, sans les répéter. |
+| Modèles de demandes | Bouton à côté du trombone : enregistrer une demande refaite souvent, ou partir d'un exemple (fiche produit, posts, réponse à un client). |
+| Modifier et renvoyer | Le crayon à côté de ta demande : tu la corriges, elle repart ; l'ancienne reste dans l'historique. |
+| Export | Télécharger une conversation en texte (.md) ou l'imprimer / l'enregistrer en PDF. |
+| Notifications | Quand MAYSON finit pendant que tu es ailleurs : (1) dans l'onglet, et une notification si tu l'actives (Paramètres → Notifications). |
+| Tâches programmées | « Chaque lundi à 8 h, résume mes ventes » : MAYSON le refait tout seul, à ton heure ; réponses dans une conversation à part et sur Telegram pour toi. |
+| Entrer avec l'empreinte | Empreinte, visage ou code du téléphone (norme WebAuthn) : seule la partie publique de la clé est gardée. |
+
+Coût : rien de payant. Les tâches programmées passent par la file d'attente Cloudflare déjà utilisée (délai de 12 h au plus,
+enchaîné) ; chaque passage compte comme une demande. 82 tests passent.
